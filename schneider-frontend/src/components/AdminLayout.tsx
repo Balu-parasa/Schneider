@@ -91,19 +91,7 @@ export const AdminLayout = () => {
       {/* Main Content Area */}
       <div className="flex-1 flex flex-col pl-16 md:pl-64">
         {/* Top Header */}
-        <header className="sticky top-0 z-40 flex h-16 items-center justify-between border-b border-slate-800 bg-slate-950/80 backdrop-blur-2xl px-6 shadow-sm">
-          <div className="flex items-center gap-4">
-             <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-950/50 border border-blue-900/50 text-blue-400 text-xs font-semibold uppercase tracking-wider">
-               <Presentation className="h-3 w-3" />
-               Demo Presentation Mode
-             </div>
-          </div>
-          <div className="flex items-center gap-4">
-            <ThemeToggle />
-            <NotificationCenter />
-          </div>
-        </header>
-
+       
         {/* Page Content */}
         <main className="flex-1 overflow-x-hidden overflow-y-auto bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-900 via-slate-950 to-slate-950">
           <AnimatePresence mode="wait">
